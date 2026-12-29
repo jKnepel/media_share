@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Colors and the font are set in theme.scss. */
+@theme {
+  --font-ui: ui-sans-serif, system-ui, sans-serif;
+}

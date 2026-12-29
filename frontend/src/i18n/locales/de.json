@@ -1,0 +1,87 @@
+{
+  "app": {
+    "title": "Media Share",
+    "unlocking": "Wird entsperrt..."
+  },
+  "auth": {
+    "autoLoginFailed": "Automatische Anmeldung fehlgeschlagen.",
+    "enterPassword": "Passwort eingeben",
+    "hidePassword": "Passwort verbergen",
+    "loginFailed": "Anmeldung fehlgeschlagen.",
+    "passwordEmpty": "Das Passwort darf nicht leer sein.",
+    "passwordPlaceholder": "Passwort",
+    "showPassword": "Passwort anzeigen",
+    "unlock": "Entsperren",
+    "unlocking": "Wird entsperrt..."
+  },
+  "common": {
+    "download": "Herunterladen",
+    "next": "Weiter",
+    "previous": "Zurueck",
+    "refresh": "Aktualisieren",
+    "signOut": "Abmelden",
+    "tryAgain": "Erneut versuchen"
+  },
+  "errors": {
+    "deleteFailed": "Löschen fehlgeschlagen.",
+    "deleteFailedWithStatus": "Löschen fehlgeschlagen ({status})",
+    "fetchMediaFailed": "Medien konnten nicht geladen werden",
+    "fetchSessionFailed": "Sitzung konnte nicht geprueft werden",
+    "loginFailedWithStatus": "Anmeldung fehlgeschlagen ({status})",
+    "networkUpload": "Netzwerkfehler beim Hochladen",
+    "uploadFailed": "Upload fehlgeschlagen",
+    "uploadFailedWithStatus": "Upload fehlgeschlagen ({status})"
+  },
+  "intro": {
+    "text": "Teilt hier Eure Fotos und Videos der Veranstaltung mit allen Gästen."
+  },
+  "language": {
+    "flag": "de",
+    "label": "Sprache"
+  },
+  "library": {
+    "all": "Alle ({count})",
+    "delete": "Löschen",
+    "deleteConfirm": "{filename} löschen?",
+    "downloadAll": "Alle herunterladen",
+    "downloadMedia": "Medien herunterladen ({count})",
+    "empty": "Noch keine {type}.",
+    "images": "Bilder ({count})",
+    "loadMore": "Mehr laden",
+    "loadedCount": "{count, plural, one {# Element geladen} other {# Elemente geladen}}",
+    "loading": "Medien werden geladen...",
+    "loadingMore": "Mehr wird geladen...",
+    "markAll": "Alle markieren",
+    "markMedia": "Medium markieren",
+    "sort": {
+      "name": "Name",
+      "size": "Größe",
+      "time": "Zeit"
+    },
+    "type": {
+      "images": "Bilder",
+      "media": "Medien",
+      "videos": "Videos"
+    },
+    "unmarkAll": "Alle abwählen",
+    "unmarkMedia": "Medium abwählen",
+    "videos": "Videos ({count})"
+  },
+  "sections": {
+    "library": "Bibliothek",
+    "upload": "Upload"
+  },
+  "theme": {
+    "dark": "dunkles",
+    "light": "helles",
+    "switchTo": "Zum {theme} Design wechseln"
+  },
+  "upload": {
+    "browseHint": "oder klicken zum Auswählen - Bilder & Videos",
+    "dropFiles": "Dateien hier ablegen",
+    "filesUploaded": "{count, plural, one {# Datei hochgeladen} other {# Dateien hochgeladen}}",
+    "more": "Mehr hochladen",
+    "release": "Loslassen zum Hochladen",
+    "uploadFailed": "Upload fehlgeschlagen"
+  }
+}

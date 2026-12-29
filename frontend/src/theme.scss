@@ -1,0 +1,53 @@
+// Color scheme and font of the app. Edit the values below and rebuild the frontend.
+
+$light: (
+  // Backgrounds, from the page surface to the strongest highlight
+  bg: #ffffff,
+  bg-1: #f5f5f5,
+  bg-2: #ebebeb,
+  bg-3: #e0e0e0,
+
+  border: #d4d4d4,
+  border-hi: #a3a3a3,
+
+  text: #111111,
+  text-dim: #5c5c5c,
+
+  // Selection, progress bars, focus
+  accent: #3b82f6,
+  accent-dim: #60a5fa,
+
+  danger: #dc2626,
+  success: #15803d,
+);
+
+// Names left out here keep their light value.
+$dark: (
+  bg: #0a0a0a,
+  bg-1: #111111,
+  bg-2: #1a1a1a,
+  bg-3: #222222,
+
+  border: #2a2a2a,
+  border-hi: #3a3a3a,
+
+  text: #e8e8e8,
+  text-dim: #888888,
+);
+
+$font: (ui-sans-serif, system-ui, sans-serif);
+
+@mixin colors($theme) {
+  @each $name, $value in $theme {
+    --color-#{$name}: #{$value};
+  }
+}
+
+:root {
+  @include colors($light);
+  --font-ui: #{$font};
+}
+
+.dark {
+  @include colors($dark);
+}

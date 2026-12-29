@@ -1,0 +1,87 @@
+{
+  "app": {
+    "title": "Media Share",
+    "unlocking": "Unlocking..."
+  },
+  "auth": {
+    "autoLoginFailed": "Automatic login failed.",
+    "enterPassword": "Enter password",
+    "hidePassword": "Hide password",
+    "loginFailed": "Login failed.",
+    "passwordEmpty": "Password cannot be empty.",
+    "passwordPlaceholder": "Password",
+    "showPassword": "Show password",
+    "unlock": "Unlock",
+    "unlocking": "Unlocking..."
+  },
+  "common": {
+    "download": "Download",
+    "next": "Next",
+    "previous": "Previous",
+    "refresh": "Refresh",
+    "signOut": "Sign out",
+    "tryAgain": "Try again"
+  },
+  "errors": {
+    "deleteFailed": "Delete failed.",
+    "deleteFailedWithStatus": "Delete failed ({status})",
+    "fetchMediaFailed": "Failed to load media",
+    "fetchSessionFailed": "Failed to check session",
+    "loginFailedWithStatus": "Login failed ({status})",
+    "networkUpload": "Network error during upload",
+    "uploadFailed": "Upload failed",
+    "uploadFailedWithStatus": "Upload failed ({status})"
+  },
+  "intro": {
+    "text": "Share your photos and videos from the event with all guests here."
+  },
+  "language": {
+    "flag": "gb",
+    "label": "Language"
+  },
+  "library": {
+    "all": "All ({count})",
+    "delete": "Delete",
+    "deleteConfirm": "Delete {filename}?",
+    "downloadAll": "Download all",
+    "downloadMedia": "Download Media ({count})",
+    "empty": "No {type} yet.",
+    "images": "Images ({count})",
+    "loadMore": "Load more",
+    "loadedCount": "{count, plural, one {# item loaded} other {# items loaded}}",
+    "loading": "Loading media...",
+    "loadingMore": "Loading more...",
+    "markAll": "Mark all",
+    "markMedia": "Mark media",
+    "sort": {
+      "name": "Name",
+      "size": "Size",
+      "time": "Time"
+    },
+    "type": {
+      "images": "images",
+      "media": "media",
+      "videos": "videos"
+    },
+    "unmarkAll": "Unmark all",
+    "unmarkMedia": "Unmark media",
+    "videos": "Videos ({count})"
+  },
+  "sections": {
+    "library": "Library",
+    "upload": "Upload"
+  },
+  "theme": {
+    "dark": "dark",
+    "light": "light",
+    "switchTo": "Switch to {theme} theme"
+  },
+  "upload": {
+    "browseHint": "or click to browse - images & videos",
+    "dropFiles": "Drop files here",
+    "filesUploaded": "{count, plural, one {# file uploaded} other {# files uploaded}}",
+    "more": "Upload more",
+    "release": "Release to upload",
+    "uploadFailed": "Upload failed"
+  }
+}

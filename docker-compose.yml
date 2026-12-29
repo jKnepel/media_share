@@ -1,0 +1,52 @@
+services:
+
+  backend:
+    image: julianknepel/media-share-backend:${IMAGE_TAG:-latest}
+    build: ./backend
+    init: true
+    expose:
+      - "3001"
+    volumes:
+      - uploads:/app/uploads
+    environment:
+      PORT: 3001
+      UPLOAD_DIR: /app/uploads
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+      UPLOAD_PASSWORD: ${UPLOAD_PASSWORD:?Set UPLOAD_PASSWORD in .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      SESSION_MAX_AGE_SECONDS: ${SESSION_MAX_AGE_SECONDS:-2592000}
+      COOKIE_SECURE: ${COOKIE_SECURE:-auto}
+      # Reverse proxies between the visitor and the backend (the frontend nginx is one).
+      TRUST_PROXY: ${TRUST_PROXY:-1}
+      MAX_FILE_SIZE_MB: ${MAX_FILE_SIZE_MB:-5000}
+      MAX_UPLOAD_FILES: ${MAX_UPLOAD_FILES:-100}
+      MAX_STORAGE_GB: ${MAX_STORAGE_GB:-0}
+      ALLOWED_EXTENSIONS: ${ALLOWED_EXTENSIONS:-}
+      REQUEST_TIMEOUT_SECONDS: ${REQUEST_TIMEOUT_SECONDS:-21600}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3001/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  frontend:
+    image: julianknepel/media-share-frontend:${IMAGE_TAG:-latest}
+    build:
+      context: ./frontend
+      args:
+        # Leave empty to call the API through the frontend nginx proxy.
+        VITE_API_URL: ${VITE_API_URL:-}
+        # Language for first-time visitors. Empty follows the browser language.
+        VITE_DEFAULT_LOCALE: ${VITE_DEFAULT_LOCALE:-}
+    ports:
+      # Host address and port. Use 127.0.0.1:3000 behind a reverse proxy on the same host.
+      - "${FRONTEND_PORT:-3000}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  uploads:
